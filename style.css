@@ -1,10 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Single:wght@100..900&display=swap');
 body {
     text-align: center;
-    font-family: Arial, sans-serif;
+    font-family: "Bitcount Single", "Courier New", Courier, monospace;
     color: #a0dccc;
     background-color: #1e1e1e;
 }
 
 a {
-    color: #006eff;
+    color: #a0c6f9;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
 }
